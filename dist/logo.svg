@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="980" height="220" viewBox="0 0 980 220" role="img" aria-labelledby="title desc">
-  <title id="title">REIGX wordmark for dark backgrounds</title>
-  <desc id="desc">White REIGX wordmark with a teal X on a transparent background.</desc>
-  <g transform="translate(34 30)">
-    <rect x="0" y="0" width="160" height="160" rx="40" fill="#F7F9FC"/>
-    <path d="M47 119V41h37c24 0 39 13 39 33 0 19-14 31-37 31H47m43-1 39 38" fill="none" stroke="#111827" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="131" cy="142" r="8" fill="#20C7B4"/>
-  </g>
-  <text x="228" y="127" fill="#F7F9FC" font-family="Inter, Arial, sans-serif" font-size="105" font-weight="750" letter-spacing="8">REIG<tspan fill="#20C7B4">X</tspan></text>
-  <path d="M232 158H363l14-9 14 9h91" fill="none" stroke="#20C7B4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="479" y="153" width="10" height="10" rx="2" fill="#20C7B4"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -1 173 38"><path fill="#fc400e" d="M0 10 10 0h28l-10 10zM0 23l10-10h18L18 23zM0 36l10-10h8L8 36zM21 23l9-9 10 22H28z"/><g fill="#181714" fill-rule="evenodd" transform="translate(50 5)"><path d="M0 26V0h15C28 0 29 14 21 17l6 9h-9l-5-8H7v8zm7-14h7c5 0 5-6 0-6H7zM29 0h22v6H36v4h14v6H36v4h15v6H29zM55 0h7v26h-7zM92 8h-8C80 3 72 6 72 13s7 10 13 6v-3h-7v-5h14v12c-12 8-27 3-27-10S85-6 92 8zM94 0h9l5 8 6-8h8l-10 13 10 13h-9l-5-8-6 8h-9l10-13z"/></g></svg>
